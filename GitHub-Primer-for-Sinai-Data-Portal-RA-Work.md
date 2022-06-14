@@ -102,7 +102,7 @@ The following is a non-exhaustive lists of procedures to follow for using GitHub
 ### I have a question about an aspect of my work on a given manuscript
 
 1. Post the question as a comment on the issue for that manuscript
-2. Tag and/or assign Will (@wlpoter) and/or Dawn (@kirschbombe) to the issue
+2. Tag and/or assign Will (@wlpotter) and/or Dawn (@kirschbombe) to the issue
 3. Add the `help wanted` label to the issue
 
 These steps will alert Will and Dawn to respond to the question, and discussion can take place in the issue comments. If needed, we can schedule a time to discuss the problem(s) via Zoom.
